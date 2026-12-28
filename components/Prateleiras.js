@@ -6,7 +6,7 @@ import { useLoja } from './Loja';
 import './natal.css';
 
 // Se as imagens não forem .png, troque aqui (ex.: 'jpg' ou 'webp')
-const EXT = 'png';
+const EXT = 'PNG';
 const natal = ['Bacalhau', 'Panettones', 'Empório', 'Presenteáveis', 'Vinhos e Espumantes'];
 
 function Prateleira({ titulo, itens }) {
